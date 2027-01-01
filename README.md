@@ -1,5 +1,5 @@
 # Tic Tac Woe
-A tic-tac-toe bot that will try it's best to beat you!
+A tic-tac-toe bot that will try its best to beat you!
 
 
 ## Glimpses of the Game
@@ -7,11 +7,13 @@ A tic-tac-toe bot that will try it's best to beat you!
 
 
 ## How to play
-Simply find the exe file in the dist folder and download it and launch:)
-Select Easy or Hard and then select whether to play as "X" or "O"
-If you want to play over board with a friend, select "2 Player Mode"
-An Evaluation bar can be toggled on or off with a button for the same
-Select "Replay" to reset the board and play a new game
+Simply find the executable (.exe) file in the dist folder, download it, and launch it!
+
+Select Easy or Hard difficulty.
+Choose whether you want to play as X or O.
+If you want to play over the board with a friend, select 2 Player Mode.
+Toggle the Evaluation Bar on or off using the button.
+Select Replay to reset the board and start a new game.
 
 ## Technologies
 - Python
@@ -20,26 +22,29 @@ Select "Replay" to reset the board and play a new game
 
 
 ## How it works
-9 Cells are used to create the playing board
-Each cell can store either an "X" or "O"
-All the 8 possible winning conditions in a standard tic-tac-toe board are predefined in the code itself
-The AI uses a random function to play the first move if it starts the game (This is done to avoid the game from playing the same move every time. Also all of these moves are optimal moves to play as "X")
-Each outcome is given a score by the algorithm (+10 for AI win, -10 for human win, 0 for draw)
+The playing board is made up of 9 cells, each capable of storing either an X, an O, or an empty value.
+All the 8 possible winning conditions in a standard tic-tac-toe board are predefined in the code itself.
+AI chooses randomly between the four corners and the centre when it starts. These are all optimal opening moves for X.(This is done to avoid the bot from playing the same opening move every time.)
+Each outcome is given a score by the minimax algorithm (+10 for AI win, -10 for human win, 0 for draw)
+Positive scores favor X. Negative scores favor O
+The scoring system also accounts for search depth which allows the bot to chose the fastest wins and delay inevitable draws.
 The AI evaluates every move and selects the one with the highest score in its favor (Note that the AI also expects perfect moves from the player)
 An evaluation bar is also present in the program which can be toggled on or off
-In easy mode the AI simply selects a move at random 50% of the time and plays the best move the other 50% of the time
-A 2 Player mode simply lets the moves from both sides be selected and it simply checks who won
+In easy mode the AI simply selects a move at random 50% of the time while playing the best move the other 50% of the time
+The 2 Player mode allows both players to select their moves, with the game automatically checking for wins and draws.
 
+
+The AI is designed to not to lose in hard move as tic-tac-toe is a solved game with a limited number of possible configurations. Minimax can determine the best move at every turn
 
 
 
 ## Future Improvements
-- The application isn't supported on mac
-- More tic-tac-toe variants can be added
+- Add Mac OS support
+- Add more variants
 
 
   
 ## AI USAGE
-I used AI to understand each and every step of building the bot. The code wasn't simply copy pasted and I utilized AI to better understand the minimax algorithm and its implementation. One section of the code that is the evaluation algorithm was entirely created by AI. The bot can be made without adding this function but adding an evaluation metric allows it to chase the fastest win and the slowest loss.
+I used AI to understand each and every step of building the bot. The code wasn't simply copy pasted and I utilized AI to better understand the minimax algorithm and its implementation. One section of the code, specifically the evaluation algorithm was entirely created by AI. Although, the bot can be made without adding this feature, adding an evaluation metric allows it to chose the fastest win and the slowest draws.
 
 
