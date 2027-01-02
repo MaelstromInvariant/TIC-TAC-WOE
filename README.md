@@ -1,5 +1,5 @@
 # Tic Tac Woe
-A tic-tac-toe bot using minimax algorithms that cannot lose.
+A tic-tac-toe bot using minimax algorithms that cannot lose! :P
 
 
 ## Glimpses of the Game
