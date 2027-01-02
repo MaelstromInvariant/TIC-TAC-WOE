@@ -9,20 +9,20 @@ A tic-tac-toe bot that will try its best to beat you!
 ## How to play
 Simply find the executable (.exe) file in the dist folder, download it, and launch it!
 
-Select Easy or Hard difficulty.
-Choose whether you want to play as X or O.
-If you want to play over the board with a friend, select 2 Player Mode.
-Toggle the Evaluation Bar on or off using the button.
-Select Replay to reset the board and start a new game.
+- Select Easy or Hard difficulty.
+- Choose whether you want to play as X or O.
+- If you want to play over the board with a friend, select 2 Player Mode.
+- You can toggle the Evaluation Bar on or off using the button.
+- Select the replay button to reset the board and start a new game.
 
-## Technologies
+## Technologies Used
 - Python
 - Tkinter (GUI)
 - PyInstaller (executable packaging)
 
 
 ## How it works
-- The playing board is made up of 9 cells, each capable of storing either an X, an O, or an empty value.
+- The playing board is made up of 9 cells, each storing either an X, an O, or an empty value.
 - All 8 possible winning conditions in a standard tic-tac-toe board are predefined in the code itself.
 - The AI chooses randomly between the four corners and the center when it starts. These are all optimal opening moves for X. (This is done to avoid the bot from playing the same opening move every time.)
 - Each outcome is given a score by the minimax algorithm. (+10 for AI win, -10 for human win, 0 for draw)
