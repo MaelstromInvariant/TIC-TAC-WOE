@@ -1,5 +1,5 @@
 # Tic Tac Woe
-A tic-tac-toe bot that will try its best to beat you!
+A tic-tac-toe bot using minimax algorithms that cannot lose.
 
 
 ## Glimpses of the Game
@@ -7,7 +7,7 @@ A tic-tac-toe bot that will try its best to beat you!
 
 
 ## How to play
-Simply find the executable (.exe) file in the dist folder, download it, and play! :)
+Simply find the executable (.exe) file in the dist folder, download it and play! :)
 
 - Select Easy or Hard difficulty.
 - Choose whether you want to play as X or O.
@@ -35,6 +35,10 @@ Simply find the executable (.exe) file in the dist folder, download it, and play
 
 
 The AI is designed to not to lose in hard move as tic-tac-toe is a solved game with a limited number of possible configurations. Minimax can determine the best move at every turn
+
+## What if I win in hard mode?
+Stop lying Chuck, you obviously cheated. 😡 
+
 
 
 
