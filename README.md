@@ -45,6 +45,7 @@ Stop lying Chuck, you obviously cheated. 😡
 ## Future Improvements
 - Add macOS support
 - Add more tic-tac-toe variants
+- Improve GUI
 
 
   
