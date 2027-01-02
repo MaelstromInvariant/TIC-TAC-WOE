@@ -7,7 +7,7 @@ A tic-tac-toe bot that will try its best to beat you!
 
 
 ## How to play
-Simply find the executable (.exe) file in the dist folder, download it, and launch it!
+Simply find the executable (.exe) file in the dist folder, download it, and play! :)
 
 - Select Easy or Hard difficulty.
 - Choose whether you want to play as X or O.
